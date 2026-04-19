@@ -1,0 +1,44 @@
+HOSPITAL POLICIES AND PROCEDURES
+=================================
+
+POLICY 1: APPOINTMENT BOOKING
+- Patients must book appointments at least 24 hours in advance.
+- Emergency walk-ins are accepted 24/7 at the ER entrance.
+- Cancellations must be made at least 4 hours before the appointment time.
+- Missed appointments without cancellation may incur a $25 administrative fee.
+- Children under 18 must be accompanied by a parent or legal guardian.
+
+POLICY 2: INSURANCE AND BILLING
+- We accept Medicare, Medicaid, Blue Cross, Aetna, Cigna, and UnitedHealth.
+- Self-pay patients receive a 15% discount if payment is made on the day of service.
+- Billing disputes must be submitted in writing within 90 days of the statement date.
+- Co-pays are due at the time of service.
+
+POLICY 3: PATIENT PRIVACY (HIPAA)
+- All patient records are protected under HIPAA regulations.
+- Patients have the right to access their own medical records within 30 days of request.
+- Medical information will not be shared with third parties without written consent.
+- Violations of patient privacy are reported to the Privacy Officer immediately.
+
+POLICY 4: EMERGENCY PROCEDURES
+- Chest pain, difficulty breathing, sudden numbness, or loss of consciousness require
+  immediate ER visit or call 911.
+- The ER is open 24 hours a day, 7 days a week.
+- Triage nurses assess severity upon arrival using the ESI (Emergency Severity Index).
+
+POLICY 5: MEDICATION REFILLS
+- Prescription refills require a valid prescription from a licensed physician.
+- Controlled substances cannot be refilled more than 30 days before running out.
+- Patients should allow 48 hours for refill processing.
+
+POLICY 6: VISITING HOURS
+- General wards: 9:00 AM – 8:00 PM daily.
+- ICU: 10:00 AM – 12:00 PM and 4:00 PM – 6:00 PM (2 visitors at a time).
+- Maternity ward: Partners may visit 24/7; other visitors 10:00 AM – 7:00 PM.
+- Children under 12 are not permitted in ICU.
+
+POLICY 7: COVID-19 AND INFECTION CONTROL
+- Masks are required in all clinical areas.
+- Hand sanitizer stations are available throughout the facility.
+- Patients with respiratory symptoms are asked to notify reception before entering.
+- Isolation protocols are followed for confirmed or suspected infectious disease cases.

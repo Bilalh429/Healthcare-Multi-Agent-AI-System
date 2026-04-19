@@ -1,0 +1,17 @@
+# ── Core LangChain (pinned for compatibility) ──────────────
+langchain==0.3.25
+langchain-core==0.3.84
+langchain-community==0.3.24
+langchain-openai==0.3.19
+
+# ── LangGraph ──────────────────────────────────────────────
+langgraph>=0.2.0
+
+# ── Vector store ───────────────────────────────────────────
+faiss-cpu
+
+# ── Utilities ──────────────────────────────────────────────
+openai
+requests
+python-dotenv
+tiktoken
